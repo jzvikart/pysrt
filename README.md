@@ -1,7 +1,10 @@
 # SRT subtitle time correction
 
-To calculate offset and scale you need two sample points, preferrably one at the beginning and one at the end of the
-video. `v0` and `v1` are timestamps at the video start and end, and `d0` and `d1` are subtitle offsets in seconds
+This is a utility for linear shifting of SRT subtitles. Use it when you have a SRT subtitle that is good, except that it
+runs either too fast or too slow.
+
+To calculate offset and scale you need two sample points, preferrably one near the beginning of the video and one near
+the end. `v0` and `v1` are timestamps at the video start and end, and `d0` and `d1` are subtitle offsets in seconds
 (as you enter them in VLC adjustments).
 
 
