@@ -77,10 +77,6 @@ def calculate_time_correction_offset_and_scale(v0: float, d0: float, v1: float, 
 
 
 def main(argv: Sequence[str]):
-    # To calculate offset and scale you need two points, preferrably one at the beginning and one at the end.
-    # v0 and v1 are timestamps at the video start and end, and d0 and d1 are subtitle offsets in seconds
-    # (as you need to enter them in VLC adjustments).
-
     v0 = parse_timestamp(argv[0])
     d0 = float(argv[1])
     v1 = parse_timestamp(argv[2])
